@@ -1,6 +1,6 @@
 # Tumbuh harian
 
-Tracker perkembangan diri: checklist harian, dasbor persentase, kesehatan, keuangan, rank Mobile Legends, penguasaan mata kuliah, dan target.
+Tracker perkembangan diri: checklist harian, mutabaah ibadah (persentase terpisah), dasbor persentase, kesehatan, keuangan, rank Mobile Legends, penguasaan mata kuliah, dan target.
 Satu file, tanpa instalasi: buka `index.html` di browser.
 
 - Dibuka sebagai file biasa atau lewat GitHub Pages, data disimpan di browser perangkat itu saja (`localStorage`).
